@@ -2,9 +2,9 @@
   "mode": "dynamic",
   "api_key": "goldapi-ec83smh66r30m-io",
   "last": {
-    "gold_per_10g": 122191.58,
-    "silver_per_kg": 149126.76,
-    "timestamp": "2025-10-28T06:53:14.928147"
+    "gold_per_10g": 126735.0,
+    "silver_per_kg": 155000.0,
+    "timestamp": "2025-10-28T10:27:24.299586"
   },
   "update_threshold_percent": 5,
   "categories": [
