@@ -547,3 +547,90 @@
 2025-10-28 15:57:26,420 - shree_ji_app - INFO - API: Fetching prices
 2025-10-28 15:57:42,521 - shree_ji_app - INFO - API: Fetching prices
 2025-10-28 15:58:02,522 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 15:58:25,511 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 15:59:07,058 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 15:59:41,494 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:00:02,768 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:00:25,523 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:01:03,536 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:01:25,513 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:02:04,504 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:02:25,506 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:03:05,511 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:09:22,130 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:09:22,183 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:10:21,787 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:10:21,904 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:11:22,563 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:11:22,690 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:12:24,311 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:12:24,422 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:12:45,318 - shree_ji_app - INFO - API: Update requested
+2025-10-28 16:12:56,596 - shree_ji_app - WARNING - Fetch attempt 1 failed: GoldAPI error for gold: {'error': 'Monthly API quota exceeded. Add billing details to upgrade to Unlimited reqs/month plan.'}
+2025-10-28 16:13:04,597 - shree_ji_app - WARNING - Fetch attempt 2 failed: GoldAPI error for gold: {'error': 'Monthly API quota exceeded. Add billing details to upgrade to Unlimited reqs/month plan.'}
+2025-10-28 16:13:07,522 - shree_ji_app - INFO - API: Update requested
+2025-10-28 16:13:14,374 - shree_ji_app - WARNING - Fetch attempt 3 failed: GoldAPI error for gold: {'error': 'Monthly API quota exceeded. Add billing details to upgrade to Unlimited reqs/month plan.'}
+2025-10-28 16:13:14,375 - shree_ji_app - ERROR - All fetch attempts failed: GoldAPI error for gold: {'error': 'Monthly API quota exceeded. Add billing details to upgrade to Unlimited reqs/month plan.'}
+2025-10-28 16:13:14,377 - shree_ji_app - INFO - Using fallback rates due to API failure
+2025-10-28 16:13:14,379 - shree_ji_app - INFO - Using fallback Meerut rates
+2025-10-28 16:13:14,390 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-28 16:13:14,392 - shree_ji_app - INFO - Prices updated
+2025-10-28 16:13:14,400 - shree_ji_app - INFO - API update: updated=True, changed=0.0%
+2025-10-28 16:13:14,444 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:13:14,773 - shree_ji_app - WARNING - Fetch attempt 1 failed: GoldAPI error for gold: {'error': 'Monthly API quota exceeded. Add billing details to upgrade to Unlimited reqs/month plan.'}
+2025-10-28 16:13:21,209 - shree_ji_app - INFO - API: Update requested
+2025-10-28 16:13:22,560 - shree_ji_app - WARNING - Fetch attempt 2 failed: GoldAPI error for gold: {'error': 'Monthly API quota exceeded. Add billing details to upgrade to Unlimited reqs/month plan.'}
+2025-10-28 16:13:26,767 - shree_ji_app - WARNING - Fetch attempt 1 failed: GoldAPI error for gold: {'error': 'Monthly API quota exceeded. Add billing details to upgrade to Unlimited reqs/month plan.'}
+2025-10-28 16:13:30,037 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:13:35,299 - shree_ji_app - WARNING - Fetch attempt 3 failed: GoldAPI error for gold: {'error': 'Monthly API quota exceeded. Add billing details to upgrade to Unlimited reqs/month plan.'}
+2025-10-28 16:13:35,313 - shree_ji_app - ERROR - All fetch attempts failed: GoldAPI error for gold: {'error': 'Monthly API quota exceeded. Add billing details to upgrade to Unlimited reqs/month plan.'}
+2025-10-28 16:13:35,319 - shree_ji_app - INFO - Using fallback rates due to API failure
+2025-10-28 16:13:35,330 - shree_ji_app - INFO - Using fallback Meerut rates
+2025-10-28 16:13:35,351 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-28 16:13:35,367 - shree_ji_app - INFO - Prices updated
+2025-10-28 16:13:35,391 - shree_ji_app - INFO - API update: updated=True, changed=0.0%
+2025-10-28 16:13:35,767 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:13:42,410 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:13:43,055 - shree_ji_app - WARNING - Fetch attempt 2 failed: HTTPSConnectionPool(host='www.goldapi.io', port=443): Read timed out. (read timeout=10)
+2025-10-28 16:13:57,891 - shree_ji_app - WARNING - Fetch attempt 3 failed: GoldAPI error for gold: {'error': 'Monthly API quota exceeded. Add billing details to upgrade to Unlimited reqs/month plan.'}
+2025-10-28 16:13:57,891 - shree_ji_app - ERROR - All fetch attempts failed: GoldAPI error for gold: {'error': 'Monthly API quota exceeded. Add billing details to upgrade to Unlimited reqs/month plan.'}
+2025-10-28 16:13:57,891 - shree_ji_app - INFO - Using fallback rates due to API failure
+2025-10-28 16:13:57,892 - shree_ji_app - INFO - Using fallback Meerut rates
+2025-10-28 16:13:57,893 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-28 16:13:57,893 - shree_ji_app - INFO - Prices updated
+2025-10-28 16:13:57,898 - shree_ji_app - INFO - API update: updated=True, changed=0.0%
+2025-10-28 16:13:57,928 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:14:25,508 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:14:26,628 - shree_ji_app - INFO - API: Update requested
+2025-10-28 16:14:30,455 - shree_ji_app - WARNING - Fetch attempt 1 failed: GoldAPI error for gold: {'error': 'Monthly API quota exceeded. Add billing details to upgrade to Unlimited reqs/month plan.'}
+2025-10-28 16:14:38,794 - shree_ji_app - WARNING - Fetch attempt 2 failed: GoldAPI error for gold: {'error': 'Monthly API quota exceeded. Add billing details to upgrade to Unlimited reqs/month plan.'}
+2025-10-28 16:14:42,429 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:14:53,605 - shree_ji_app - INFO - API: Update requested
+2025-10-28 16:14:54,888 - shree_ji_app - WARNING - Fetch attempt 3 failed: GoldAPI error for gold: {'error': 'Monthly API quota exceeded. Add billing details to upgrade to Unlimited reqs/month plan.'}
+2025-10-28 16:14:54,893 - shree_ji_app - ERROR - All fetch attempts failed: GoldAPI error for gold: {'error': 'Monthly API quota exceeded. Add billing details to upgrade to Unlimited reqs/month plan.'}
+2025-10-28 16:14:54,897 - shree_ji_app - INFO - Using fallback rates due to API failure
+2025-10-28 16:14:54,900 - shree_ji_app - INFO - Using fallback Meerut rates
+2025-10-28 16:14:55,026 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-28 16:14:55,049 - shree_ji_app - INFO - Prices updated
+2025-10-28 16:14:55,064 - shree_ji_app - INFO - API update: updated=True, changed=0.0%
+2025-10-28 16:15:05,968 - shree_ji_app - WARNING - Fetch attempt 1 failed: GoldAPI error for gold: {'error': 'Monthly API quota exceeded. Add billing details to upgrade to Unlimited reqs/month plan.'}
+2025-10-28 16:15:15,406 - shree_ji_app - WARNING - Fetch attempt 2 failed: GoldAPI error for gold: {'error': 'Monthly API quota exceeded. Add billing details to upgrade to Unlimited reqs/month plan.'}
+2025-10-28 16:15:21,961 - shree_ji_app - WARNING - Fetch attempt 3 failed: GoldAPI error for gold: {'error': 'Monthly API quota exceeded. Add billing details to upgrade to Unlimited reqs/month plan.'}
+2025-10-28 16:15:21,964 - shree_ji_app - ERROR - All fetch attempts failed: GoldAPI error for gold: {'error': 'Monthly API quota exceeded. Add billing details to upgrade to Unlimited reqs/month plan.'}
+2025-10-28 16:15:21,965 - shree_ji_app - INFO - Using fallback rates due to API failure
+2025-10-28 16:15:21,966 - shree_ji_app - INFO - Using fallback Meerut rates
+2025-10-28 16:15:21,980 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-28 16:15:21,986 - shree_ji_app - INFO - Prices updated
+2025-10-28 16:15:22,000 - shree_ji_app - INFO - API update: updated=True, changed=0.0%
+2025-10-28 16:15:22,063 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:15:29,827 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:16:05,441 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:16:27,452 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:16:51,503 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:17:34,621 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:17:51,647 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:18:25,501 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:18:51,607 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:19:25,552 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:19:51,490 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 16:20:25,595 - shree_ji_app - INFO - API: Fetching prices
