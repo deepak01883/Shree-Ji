@@ -1,0 +1,22 @@
+:root{
+  --bg:#1a0000;
+  --card:#330000;
+  --highlight:#cc3333;
+  --text:#ffffff;
+  --accent:#660000;
+  --input:#2a0000;
+}
+
+.bg-dark-red{ background-color:var(--bg); color:var(--text); }
+.card{
+  background:var(--card);
+  padding:1rem;
+  border-radius:0.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+  border: 1px solid rgba(255,255,255,0.03);
+}
+.bg-highlight{ background:var(--highlight); color:black; }
+.border-accent{ border-color:var(--accent); }
+.bg-card{ background:var(--card) }
+.text-accent{ color:var(--accent) }
+.bg-dark-input{ background:var(--input); color:var(--text); }

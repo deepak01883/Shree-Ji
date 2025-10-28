@@ -1,0 +1,37 @@
+{
+  "mode": "dynamic",
+  "api_key": "goldapi-ec83smh66r30m-io",
+  "last": {
+    "gold_per_10g": 122191.58,
+    "silver_per_kg": 149126.76,
+    "timestamp": "2025-10-28T06:53:14.928147"
+  },
+  "update_threshold_percent": 5,
+  "categories": [
+    {
+      "id": 1,
+      "name": "18K(75%) Gold Jwellry/10g",
+      "formula": "gold * 0.85"
+    },
+    {
+      "id": 2,
+      "name": "Silver-Payal,Bichwa, etc",
+      "formula": "silver / 100 * 0.75"
+    },
+    {
+      "id": 3,
+      "name": "10g Silver Coin 999",
+      "formula": "silver / 100 * 1.12"
+    },
+    {
+      "id": 4,
+      "name": "Silver Bracelet, Ring, Chain, etc",
+      "formula": "silver / 100 * 0.87"
+    },
+    {
+      "id": 5,
+      "name": "10g Gold Coin 999(24K)",
+      "formula": "gold * 1.06"
+    }
+  ]
+}

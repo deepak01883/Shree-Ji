@@ -1,0 +1,69 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Shree Ji Jewellers — Prices</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="bg-dark-red min-h-screen text-white" style="background-image: url('{{ url_for('static', filename='images/imagesbackground.jpg.png') }}'); background-size: cover; background-repeat: no-repeat; background-position: center;">
+  <header class="p-4 flex items-center justify-start border-b border-accent bg-transparent">
+    <div class="flex items-center gap-3">
+      <div>
+        <img src="{{ url_for('static', filename='images/shreeji_text.png') }}" alt="Shree Ji Jewellers" class="h-28 w-auto">
+        <div class="text-sm text-gray-200 text-front">Price board</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="p-6">
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+      <div class="card">
+        <h2 class="font-semibold text-xl">24 K Gold(100%)(₹ / 10 g)</h2>
+        <div class="text-4xl mt-2 font-bold">₹ {{ "{:,.0f}".format(last.gold_per_10g) }}</div>
+      </div>
+      <div class="card">
+        <h2 class="font-semibold text-xl">Silver 100% (₹ / kg)</h2>
+        <div class="text-4xl mt-2 font-bold">₹ {{ "{:,.0f}".format(last.silver_per_kg) }}</div>
+      </div>
+    </section>
+
+    <section class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      {% for cat in categories %}
+      <div class="card">
+        <h3 class="font-semibold">{{ cat.name }}</h3>
+        <div class="text-2xl mt-2">₹ {{ "{:,.0f}".format(cat.price) }}</div>
+      </div>
+      {% endfor %}
+    </section>
+  </main>
+
+  <footer class="fixed bottom-0 left-0 right-0 p-4 bg-dark-red border-t border-accent flex flex-col items-center gap-2">
+    <div class="text-center text-sm text-gray-200">
+      Phone no. - 8533889606, 8077254778<br>
+      Address - Opposite of Vimal Prasad stationary, Near Gurudwara, Bada Bazar, Seohara
+    </div>
+    <div class="flex justify-center items-center gap-4">
+      <button id="updateNow" class="px-4 py-2 rounded bg-highlight text-black font-semibold">Update Now</button>
+      <label class="flex items-center gap-2">
+        <span class="text-sm">Mode</span>
+        <select id="modeSelect" class="bg-card text-white px-2 py-1 rounded">
+          <option value="dynamic" {% if mode=='dynamic' %}selected{% endif %}>Dynamic</option>
+          <option value="manual" {% if mode=='manual' %}selected{% endif %}>Manual</option>
+        </select>
+      </label>
+      <a href="/admin" class="px-3 py-2 rounded border border-accent">Admin</a>
+    </div>
+  </footer>
+
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+  <script>
+    // inject config for UI
+    window.APP = {
+      mode: "{{ mode }}",
+      update_threshold_percent: {{ (config.update_threshold_percent if config is defined else 5) }}
+    }
+  </script>
+</body>
+</html>

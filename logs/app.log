@@ -1,0 +1,367 @@
+2025-10-24 19:25:45,435 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-24 19:25:45,453 - shree_ji_app - INFO - Mode changed to dynamic
+2025-10-24 19:25:53,601 - shree_ji_app - INFO - API: Update requested
+2025-10-24 19:25:53,615 - shree_ji_app - ERROR - API update failed: Missing API key. Set config.json api_key.
+2025-10-24 20:44:24,202 - shree_ji_app - INFO - Manual prices updated: gold=135000.0, silver=170000.0
+2025-10-24 20:45:05,922 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-24 20:45:05,924 - shree_ji_app - INFO - Mode changed to dynamic
+2025-10-25 16:34:22,935 - shree_ji_app - INFO - API: Update requested
+2025-10-25 16:34:23,031 - shree_ji_app - ERROR - API update failed: Missing API key. Set config.json api_key.
+2025-10-25 16:37:29,946 - shree_ji_app - INFO - API: Update requested
+2025-10-25 16:37:29,961 - shree_ji_app - ERROR - API update failed: Missing API key. Set config.json api_key.
+2025-10-25 17:06:02,108 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:06:02,161 - shree_ji_app - INFO - Mode changed to manual
+2025-10-25 17:06:05,835 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:06:05,920 - shree_ji_app - INFO - Mode changed to dynamic
+2025-10-25 17:06:07,823 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:06:19,286 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:06:19,298 - shree_ji_app - INFO - Price change check: gold 13.99%, silver 19.24%, max 19.24% (threshold 5%)
+2025-10-25 17:06:19,300 - shree_ji_app - INFO - Prices updated
+2025-10-25 17:06:19,307 - shree_ji_app - INFO - API update: updated=True, changed=19.23732352941177%
+2025-10-25 17:06:19,596 - shree_ji_app - INFO - API: Fetching prices
+2025-10-25 17:06:39,004 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:06:44,284 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:06:44,300 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:06:44,302 - shree_ji_app - INFO - Prices not updated (below threshold)
+2025-10-25 17:06:44,306 - shree_ji_app - INFO - API update: updated=False, changed=0.0%
+2025-10-25 17:06:59,988 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:07:08,443 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:07:08,461 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:07:08,467 - shree_ji_app - INFO - Prices updated
+2025-10-25 17:07:08,473 - shree_ji_app - INFO - API update: updated=True, changed=0.0%
+2025-10-25 17:07:17,014 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:07:23,296 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:07:23,325 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:07:23,329 - shree_ji_app - INFO - Prices updated
+2025-10-25 17:07:23,341 - shree_ji_app - INFO - API update: updated=True, changed=0.0%
+2025-10-25 17:07:34,553 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:07:46,782 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:08:01,771 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:08:16,671 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:08:28,506 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:08:40,505 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:08:55,828 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:08:55,838 - shree_ji_app - INFO - Mode changed to dynamic
+2025-10-25 17:09:05,501 - shree_ji_app - INFO - API: Fetching prices
+2025-10-25 17:09:16,705 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:09:20,625 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:09:20,635 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:09:20,636 - shree_ji_app - INFO - Prices not updated (below threshold)
+2025-10-25 17:09:20,636 - shree_ji_app - INFO - API update: updated=False, changed=0.0%
+2025-10-25 17:09:29,105 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:09:36,284 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:09:36,298 - shree_ji_app - INFO - Mode changed to manual
+2025-10-25 17:09:36,337 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:09:36,365 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:09:36,370 - shree_ji_app - INFO - Prices updated
+2025-10-25 17:09:36,380 - shree_ji_app - INFO - API update: updated=True, changed=0.0%
+2025-10-25 17:09:59,638 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:09:59,650 - shree_ji_app - INFO - Mode changed to manual
+2025-10-25 17:10:09,692 - shree_ji_app - INFO - API: Fetching prices
+2025-10-25 17:10:18,769 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:10:23,530 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:10:23,543 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:10:23,547 - shree_ji_app - INFO - Prices not updated (below threshold)
+2025-10-25 17:10:23,554 - shree_ji_app - INFO - API update: updated=False, changed=0.0%
+2025-10-25 17:10:35,416 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:10:35,429 - shree_ji_app - INFO - Mode changed to dynamic
+2025-10-25 17:10:44,740 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:10:48,918 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:10:48,927 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:10:48,931 - shree_ji_app - INFO - Prices not updated (below threshold)
+2025-10-25 17:10:48,932 - shree_ji_app - INFO - API update: updated=False, changed=0.0%
+2025-10-25 17:10:59,782 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:11:04,966 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:11:04,984 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:11:04,994 - shree_ji_app - INFO - Prices updated
+2025-10-25 17:11:05,015 - shree_ji_app - INFO - API update: updated=True, changed=0.0%
+2025-10-25 17:11:51,494 - shree_ji_app - INFO - Manual prices updated: gold=120000.0, silver=140000.0
+2025-10-25 17:12:00,347 - shree_ji_app - INFO - API: Fetching prices
+2025-10-25 17:12:21,275 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:12:21,287 - shree_ji_app - INFO - Mode changed to dynamic
+2025-10-25 17:12:34,057 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:12:45,043 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:12:45,057 - shree_ji_app - INFO - Price change check: gold 3.24%, silver 1.93%, max 3.24% (threshold 5%)
+2025-10-25 17:12:45,064 - shree_ji_app - INFO - Prices not updated (below threshold)
+2025-10-25 17:12:45,069 - shree_ji_app - INFO - API update: updated=False, changed=3.240108333333337%
+2025-10-25 17:12:59,208 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:13:03,406 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:13:03,422 - shree_ji_app - INFO - Price change check: gold 3.24%, silver 1.93%, max 3.24% (threshold 5%)
+2025-10-25 17:13:03,426 - shree_ji_app - INFO - Prices updated
+2025-10-25 17:13:03,438 - shree_ji_app - INFO - API update: updated=True, changed=3.240108333333337%
+2025-10-25 17:13:18,057 - shree_ji_app - INFO - API: Fetching prices
+2025-10-25 17:13:27,817 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:13:27,827 - shree_ji_app - INFO - Mode changed to manual
+2025-10-25 17:13:38,932 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:13:43,294 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:13:43,306 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:13:43,326 - shree_ji_app - INFO - Prices not updated (below threshold)
+2025-10-25 17:13:43,348 - shree_ji_app - INFO - API update: updated=False, changed=0.0%
+2025-10-25 17:13:55,237 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:13:59,783 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:13:59,801 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:13:59,803 - shree_ji_app - INFO - Prices updated
+2025-10-25 17:13:59,809 - shree_ji_app - INFO - API update: updated=True, changed=0.0%
+2025-10-25 17:14:10,362 - shree_ji_app - INFO - API: Fetching prices
+2025-10-25 17:14:20,977 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:14:21,020 - shree_ji_app - INFO - Mode changed to dynamic
+2025-10-25 17:14:30,167 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:14:34,368 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:14:34,378 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:14:34,378 - shree_ji_app - INFO - Prices updated
+2025-10-25 17:14:34,382 - shree_ji_app - INFO - API update: updated=True, changed=0.0%
+2025-10-25 17:14:46,692 - shree_ji_app - INFO - API: Fetching prices
+2025-10-25 17:14:55,846 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:14:59,743 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:14:59,851 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:14:59,939 - shree_ji_app - INFO - Prices not updated (below threshold)
+2025-10-25 17:14:59,991 - shree_ji_app - INFO - API update: updated=False, changed=0.0%
+2025-10-25 17:15:19,386 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:15:34,802 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:15:34,836 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:15:34,856 - shree_ji_app - INFO - Prices updated
+2025-10-25 17:15:34,881 - shree_ji_app - INFO - API update: updated=True, changed=0.0%
+2025-10-25 17:15:42,422 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:15:46,627 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:15:46,639 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:15:46,645 - shree_ji_app - INFO - Prices updated
+2025-10-25 17:15:46,651 - shree_ji_app - INFO - API update: updated=True, changed=0.0%
+2025-10-25 17:16:03,092 - shree_ji_app - INFO - API: Fetching prices
+2025-10-25 17:16:12,065 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:16:12,071 - shree_ji_app - WARNING - Invalid mode: invalid
+2025-10-25 17:16:20,573 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:16:24,700 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:16:24,713 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:16:24,717 - shree_ji_app - INFO - Prices not updated (below threshold)
+2025-10-25 17:16:24,722 - shree_ji_app - INFO - API update: updated=False, changed=0.0%
+2025-10-25 17:16:57,514 - shree_ji_app - INFO - Manual prices updated: gold=120000.0, silver=140000.0
+2025-10-25 17:17:06,837 - shree_ji_app - INFO - API: Fetching prices
+2025-10-25 17:17:26,236 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:17:26,270 - shree_ji_app - INFO - Mode changed to dynamic
+2025-10-25 17:17:34,330 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:17:38,324 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:17:38,334 - shree_ji_app - INFO - Price change check: gold 3.24%, silver 1.93%, max 3.24% (threshold 5%)
+2025-10-25 17:17:38,336 - shree_ji_app - INFO - Prices updated
+2025-10-25 17:17:38,340 - shree_ji_app - INFO - API update: updated=True, changed=3.240108333333337%
+2025-10-25 17:17:51,764 - shree_ji_app - INFO - API: Fetching prices
+2025-10-25 17:18:15,038 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:18:20,124 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:18:20,134 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:18:20,140 - shree_ji_app - INFO - Prices not updated (below threshold)
+2025-10-25 17:18:20,147 - shree_ji_app - INFO - API update: updated=False, changed=0.0%
+2025-10-25 17:18:30,384 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:18:35,079 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:18:35,095 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:18:35,103 - shree_ji_app - INFO - Prices updated
+2025-10-25 17:18:35,111 - shree_ji_app - INFO - API update: updated=True, changed=0.0%
+2025-10-25 17:18:46,248 - shree_ji_app - INFO - API: Fetching prices
+2025-10-25 17:18:57,424 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:19:03,378 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:19:03,394 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:19:03,404 - shree_ji_app - INFO - Prices not updated (below threshold)
+2025-10-25 17:19:03,410 - shree_ji_app - INFO - API update: updated=False, changed=0.0%
+2025-10-25 17:19:12,697 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:19:17,189 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:19:17,199 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:19:17,205 - shree_ji_app - INFO - Prices not updated (below threshold)
+2025-10-25 17:19:17,212 - shree_ji_app - INFO - API update: updated=False, changed=0.0%
+2025-10-25 17:19:29,064 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:19:34,401 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:19:34,413 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:19:34,415 - shree_ji_app - INFO - Prices not updated (below threshold)
+2025-10-25 17:19:34,419 - shree_ji_app - INFO - API update: updated=False, changed=0.0%
+2025-10-25 17:19:46,512 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:19:50,876 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:19:50,886 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:19:50,888 - shree_ji_app - INFO - Prices not updated (below threshold)
+2025-10-25 17:19:50,892 - shree_ji_app - INFO - API update: updated=False, changed=0.0%
+2025-10-25 17:20:04,736 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:20:09,716 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:20:09,732 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:20:09,736 - shree_ji_app - INFO - Prices not updated (below threshold)
+2025-10-25 17:20:09,744 - shree_ji_app - INFO - API update: updated=False, changed=0.0%
+2025-10-25 17:20:20,824 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:20:25,176 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:20:25,188 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:20:25,190 - shree_ji_app - INFO - Prices not updated (below threshold)
+2025-10-25 17:20:25,192 - shree_ji_app - INFO - API update: updated=False, changed=0.0%
+2025-10-25 17:20:36,231 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:20:41,154 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:20:41,200 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:20:41,222 - shree_ji_app - INFO - Prices not updated (below threshold)
+2025-10-25 17:20:41,283 - shree_ji_app - INFO - API update: updated=False, changed=0.0%
+2025-10-25 17:20:52,786 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:20:56,919 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:20:56,939 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:20:56,958 - shree_ji_app - INFO - Prices not updated (below threshold)
+2025-10-25 17:20:56,972 - shree_ji_app - INFO - API update: updated=False, changed=0.0%
+2025-10-25 17:21:17,527 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:21:26,160 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:21:37,411 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:21:45,416 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:21:53,184 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:22:02,196 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:22:14,038 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:22:25,922 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:22:35,330 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:22:46,182 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:22:59,528 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:23:16,305 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:23:25,605 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:23:38,969 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:23:51,208 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:24:05,877 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:24:13,604 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:24:24,048 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:24:40,495 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:24:50,876 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:25:04,095 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:25:13,770 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:25:23,274 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:25:36,119 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:25:43,754 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:26:21,617 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:26:29,656 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:26:58,536 - shree_ji_app - INFO - API: Fetching prices
+2025-10-25 17:27:09,790 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:27:14,198 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:27:14,242 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:27:14,330 - shree_ji_app - INFO - Prices not updated (below threshold)
+2025-10-25 17:27:14,399 - shree_ji_app - INFO - API update: updated=False, changed=0.0%
+2025-10-25 17:27:25,032 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:27:28,689 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:27:28,701 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:27:28,705 - shree_ji_app - INFO - Prices updated
+2025-10-25 17:27:28,713 - shree_ji_app - INFO - API update: updated=True, changed=0.0%
+2025-10-25 17:28:19,615 - shree_ji_app - INFO - Manual prices updated: gold=120000.0, silver=140000.0
+2025-10-25 17:28:41,372 - shree_ji_app - INFO - API: Fetching prices
+2025-10-25 17:29:23,353 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:29:26,760 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:29:32,200 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=116111.87466990828, silver_per_kg=137296.54814666894
+2025-10-25 17:29:32,212 - shree_ji_app - INFO - Price change check: gold 3.24%, silver 1.93%, max 3.24% (threshold 5%)
+2025-10-25 17:29:32,214 - shree_ji_app - INFO - Prices updated
+2025-10-25 17:29:32,229 - shree_ji_app - INFO - API update: updated=True, changed=3.240108333333337%
+2025-10-25 17:29:38,130 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:36:34,685 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:36:39,926 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=126735, silver_per_kg=155000
+2025-10-25 17:36:39,936 - shree_ji_app - INFO - Price change check: gold 9.15%, silver 12.89%, max 12.89% (threshold 5%)
+2025-10-25 17:36:39,940 - shree_ji_app - INFO - Prices updated
+2025-10-25 17:36:39,946 - shree_ji_app - INFO - API update: updated=True, changed=12.894315261381303%
+2025-10-25 17:36:42,958 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:36:47,949 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=126735, silver_per_kg=155000
+2025-10-25 17:36:47,957 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:36:47,961 - shree_ji_app - INFO - Prices updated
+2025-10-25 17:36:47,967 - shree_ji_app - INFO - API update: updated=True, changed=0.0%
+2025-10-25 17:36:54,132 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:36:59,479 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=126735, silver_per_kg=155000
+2025-10-25 17:36:59,509 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:36:59,519 - shree_ji_app - INFO - Prices updated
+2025-10-25 17:36:59,528 - shree_ji_app - INFO - API update: updated=True, changed=0.0%
+2025-10-25 17:37:00,767 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:37:00,834 - shree_ji_app - INFO - Mode changed to dynamic
+2025-10-25 17:37:02,060 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:37:05,882 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:37:05,899 - shree_ji_app - INFO - Mode changed to dynamic
+2025-10-25 17:37:06,985 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=126735, silver_per_kg=155000
+2025-10-25 17:37:06,996 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:37:06,998 - shree_ji_app - INFO - Prices updated
+2025-10-25 17:37:07,003 - shree_ji_app - INFO - API update: updated=True, changed=0.0%
+2025-10-25 17:37:08,602 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:37:13,383 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=126735, silver_per_kg=155000
+2025-10-25 17:37:13,390 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:37:13,392 - shree_ji_app - INFO - Prices updated
+2025-10-25 17:37:13,396 - shree_ji_app - INFO - API update: updated=True, changed=0.0%
+2025-10-25 17:37:23,171 - shree_ji_app - INFO - API: Fetching prices
+2025-10-25 17:37:26,052 - shree_ji_app - INFO - API: Fetching prices
+2025-10-25 17:37:34,547 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:37:47,953 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:37:59,416 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:38:04,247 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:38:04,270 - shree_ji_app - INFO - Mode changed to manual
+2025-10-25 17:38:06,645 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:38:06,677 - shree_ji_app - INFO - Mode changed to dynamic
+2025-10-25 17:38:08,906 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:38:10,210 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:38:14,670 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=126735, silver_per_kg=155000
+2025-10-25 17:38:14,688 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:38:14,710 - shree_ji_app - INFO - Prices updated
+2025-10-25 17:38:14,721 - shree_ji_app - INFO - API update: updated=True, changed=0.0%
+2025-10-25 17:43:12,692 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:43:12,696 - shree_ji_app - INFO - Mode changed to manual
+2025-10-25 17:43:27,374 - shree_ji_app - INFO - Manual prices updated: gold=130000.0, silver=200000.0
+2025-10-25 17:43:32,314 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 17:43:32,320 - shree_ji_app - INFO - Mode changed to dynamic
+2025-10-25 17:43:34,428 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:43:39,466 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=126735, silver_per_kg=155000
+2025-10-25 17:43:39,476 - shree_ji_app - INFO - Price change check: gold 2.51%, silver 22.50%, max 22.50% (threshold 5%)
+2025-10-25 17:43:39,478 - shree_ji_app - INFO - Prices updated
+2025-10-25 17:43:39,486 - shree_ji_app - INFO - API update: updated=True, changed=22.5%
+2025-10-25 17:58:12,360 - shree_ji_app - INFO - API: Update requested
+2025-10-25 17:58:16,133 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=126735, silver_per_kg=155000
+2025-10-25 17:58:16,136 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-25 17:58:16,136 - shree_ji_app - INFO - Prices updated
+2025-10-25 17:58:16,145 - shree_ji_app - INFO - API update: updated=True, changed=0.0%
+2025-10-25 22:05:01,433 - shree_ji_app - INFO - Manual prices updated: gold=140000.0, silver=200000.0
+2025-10-25 22:05:43,188 - shree_ji_app - INFO - API: Mode toggle requested
+2025-10-25 22:05:43,196 - shree_ji_app - INFO - Mode changed to dynamic
+2025-10-25 22:05:44,676 - shree_ji_app - INFO - API: Update requested
+2025-10-25 22:05:50,613 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=126735, silver_per_kg=155000
+2025-10-25 22:05:50,631 - shree_ji_app - INFO - Price change check: gold 9.47%, silver 22.50%, max 22.50% (threshold 5%)
+2025-10-25 22:05:50,633 - shree_ji_app - INFO - Prices updated
+2025-10-25 22:05:50,641 - shree_ji_app - INFO - API update: updated=True, changed=22.5%
+2025-10-28 11:44:20,110 - shree_ji_app - INFO - API: Update requested
+2025-10-28 11:44:32,060 - shree_ji_app - WARNING - Fetch attempt 1 failed: HTTPSConnectionPool(host='www.goldapi.io', port=443): Read timed out. (read timeout=10)
+2025-10-28 11:44:36,880 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=126735, silver_per_kg=155000
+2025-10-28 11:44:36,882 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-28 11:44:36,882 - shree_ji_app - INFO - Prices updated
+2025-10-28 11:44:36,885 - shree_ji_app - INFO - API update: updated=True, changed=0.0%
+2025-10-28 11:44:44,344 - shree_ji_app - INFO - API: Update requested
+2025-10-28 11:44:47,441 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=126735, silver_per_kg=155000
+2025-10-28 11:44:47,446 - shree_ji_app - INFO - Price change check: gold 0.00%, silver 0.00%, max 0.00% (threshold 5%)
+2025-10-28 11:44:47,447 - shree_ji_app - INFO - Prices updated
+2025-10-28 11:44:47,454 - shree_ji_app - INFO - API update: updated=True, changed=0.0%
+2025-10-28 11:52:29,365 - shree_ji_app - INFO - API: Update requested
+2025-10-28 11:52:33,286 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=122558.96226438203, silver_per_kg=149634.9046926953
+2025-10-28 11:52:33,301 - shree_ji_app - INFO - Price change check: gold 3.30%, silver 3.46%, max 3.46% (threshold 5%)
+2025-10-28 11:52:33,303 - shree_ji_app - INFO - Prices updated
+2025-10-28 11:52:33,315 - shree_ji_app - INFO - API update: updated=True, changed=3.4613548387096813%
+2025-10-28 11:52:33,353 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 11:53:26,522 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 11:54:25,697 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 11:55:25,702 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 11:56:25,698 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 11:57:25,706 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 11:58:25,714 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 12:01:17,080 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 12:02:17,079 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 12:03:17,101 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 12:04:17,524 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 12:05:17,514 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 12:06:17,511 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 12:07:17,523 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 12:08:18,512 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 12:09:19,517 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 12:10:20,514 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 12:11:21,517 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 12:12:22,525 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 12:13:17,891 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 12:14:18,525 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 12:15:19,526 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 12:16:20,519 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 12:17:21,512 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 12:18:17,080 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 12:19:17,079 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 12:20:17,084 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 12:21:17,076 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 12:22:17,082 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 12:23:05,250 - shree_ji_app - INFO - API: Update requested
+2025-10-28 12:23:14,926 - shree_ji_app - INFO - Successfully fetched rates: gold_per_10g=122191.58208209182, silver_per_kg=149126.75724552662
+2025-10-28 12:23:14,938 - shree_ji_app - INFO - Price change check: gold 0.30%, silver 0.34%, max 0.34% (threshold 5%)
+2025-10-28 12:23:14,940 - shree_ji_app - INFO - Prices updated
+2025-10-28 12:23:14,947 - shree_ji_app - INFO - API update: updated=True, changed=0.33958655367162666%
+2025-10-28 12:23:15,011 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 12:24:03,392 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 12:25:04,878 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 12:26:05,207 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 12:27:03,668 - shree_ji_app - INFO - API: Fetching prices
+2025-10-28 12:28:08,439 - shree_ji_app - INFO - API: Fetching prices
