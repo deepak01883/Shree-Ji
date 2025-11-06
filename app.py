@@ -33,7 +33,7 @@ def scheduled_check():
         if cfg.get("mode") != "dynamic":
             return
         api_key = cfg.get("api_key")
-        new_rates = pf.fetch_rates(api_key)
+        new_rates = pf.fetch_rates(api_key, cfg)
         last = cfg.get("last", {})
         updated, changed = pf.check_and_update(cfg, new_rates, cfg.get("update_threshold_percent", 5))
         if updated:
@@ -46,7 +46,7 @@ def scheduled_check():
 
 # Start scheduler
 scheduler = BackgroundScheduler()
-scheduler.add_job(func=scheduled_check, trigger="interval", hours=2)
+scheduler.add_job(func=scheduled_check, trigger="interval", hours=24)
 scheduler.start()
 
 @app.route("/")
@@ -79,7 +79,7 @@ def api_update():
     force = request.args.get("force", "0") == "1"
     api_key = cfg.get("api_key")
     try:
-        new_rates = pf.fetch_rates(api_key)
+        new_rates = pf.fetch_rates(api_key, cfg)
         updated, changed = pf.check_and_update(cfg, new_rates, cfg.get("update_threshold_percent", 5), force=force)
         if updated:
             save_config(cfg)
@@ -128,4 +128,5 @@ def internal_error(error):
     return "Internal server error", 500
 
 if __name__ == "__main__":
-    app.run(debug=True, host='0.0.0.0', port=5000)
+    port = int(os.environ.get('PORT', 5000))
+    app.run(debug=True, host='0.0.0.0', port=port)
