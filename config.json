@@ -1,6 +1,6 @@
 {
   "mode": "dynamic",
-  "api_key": "goldapi-ec83smh66r30m-io",
+  "api_key": "goldapi-1kxj919mhnmz36q-io",
   "last": {
     "gold_per_10g": 126735.0,
     "silver_per_kg": 155000.0,
@@ -31,7 +31,7 @@
     {
       "id": 5,
       "name": "10g Gold Coin 999(24K)",
-      "formula": "gold * 1.06"
+      "formula": "gold * 1.08"
     }
   ]
 }
